@@ -1,0 +1,38 @@
+C
+PS C:\Users\Archana\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\LocalState\sessions\F4753A24F78165CB905BBFB88911124FDF52894B\transfers\2026-48> 
+PS C:\Users\Archana\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\LocalState\sessions\F4753A24F78165CB905BBFB88911124FDF52894B\transfers\2026-48>  c:; cd 'c:\Users\Archana\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\LocalState\sessions\F4753A24F78165CB905BBFB88911124FDF52894B\transfers\2026-48'; & 'C:\Users\Archana\AppData\Local\Programs\Python\Python313\python.exe' 'c:\Users\Archana\.vscode\extensions\ms-python.debugpy-2026.6.0-win32-x64\bundled\libs\debugpy\launcher' '52289' '--' 'C:\Users\Archana\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\LocalState\sessions\F4753A24F78165CB905BBFB88911124FDF52894B\transfers\2026-48\task3.py' 
+TASK 03 - BANK MARKETING PREDICTION
+-----------------------------------
+Please select bank-full.csv or its ZIP file.
+
+Loading dataset...
+Dataset loaded successfully!
+Dataset shape: (45211, 17)
+
+First five records:
+   age           job  marital  education default  balance housing loan  contact  day month  duration  campaign  pdays  previous poutcome   y
+0   58    management  married   tertiary      no     2143     yes   no  unknown    5   may       261         1     -1         0  unknown  no
+1   44    technician   single  secondary      no       29     yes   no  unknown    5   may       151         1     -1         0  unknown  no
+2   33  entrepreneur  married  secondary      no        2     yes  yes  unknown    5   may        76         1     -1         0  unknown  no
+3   47   blue-collar  married    unknown      no     1506     yes   no  unknown    5   may        92         1     -1         0  unknown  no
+4   33       unknown   single    unknown      no        1      no   no  unknown    5   may       198         1     -1         0  unknown  no
+C:\Users\Archana\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\LocalState\sessions\F4753A24F78165CB905BBFB88911124FDF52894B\transfers\2026-48\task3.py:114: Pandas4Warning: For backward compatibility, 'str' dtypes are included by select_dtypes when 'object' dtype is specified. This behavior is deprecated and will be removed in a future version. Explicitly pass 'str' to `include` to select them, or to `exclude` to remove them and silence this warning.
+See https://pandas.pydata.org/docs/dev/user_guide/migration.html#string-migration-select-dtypes for details on how to write code that works with pandas 2 and 3.
+  categorical_features = X.select_dtypes(
+
+Training Decision Tree Classifier...
+Model trained successfully!
+
+========== MODEL RESULTS ==========
+Accuracy: 75.56 %
+
+Classification Report:
+              precision    recall  f1-score   support
+
+          no       0.98      0.74      0.84      7985
+         yes       0.31      0.86      0.45      1058
+
+    accuracy                           0.76      9043
+   macro avg       0.64      0.80      0.65      9043
+weighted avg       0.90      0.76      0.80      9043
+
